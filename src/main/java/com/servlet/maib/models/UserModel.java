@@ -1,6 +1,6 @@
 package com.servlet.maib.models;
 
-import java.security.Timestamp;
+import java.sql.Timestamp;
 
 public class UserModel {
 
@@ -26,8 +26,6 @@ public class UserModel {
 		this.role = role;
 		this.balance = 0.00;
 	}
-
-
 
 	public Integer getId() {
 		return id;
