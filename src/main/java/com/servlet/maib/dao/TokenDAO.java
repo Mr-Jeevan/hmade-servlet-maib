@@ -9,8 +9,9 @@ import java.sql.Timestamp;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.mai.bank.model.AuthToken;
-import com.mai.bank.util.DBConnection;
+import com.servlet.maib.models.AuthToken;
+import com.servlet.maib.util.DBConnection;
+
 
 public class TokenDAO {
 

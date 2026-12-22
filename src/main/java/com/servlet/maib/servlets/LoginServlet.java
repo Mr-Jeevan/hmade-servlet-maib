@@ -5,6 +5,7 @@ import java.sql.SQLException;
 
 import com.servlet.maib.dao.UserDAO;
 import com.servlet.maib.models.UserModel;
+import com.servlet.maib.service.TokenService;
 import com.servlet.maib.util.PasswordEncryptionUtil;
 import com.servlet.maib.util.ResponseUtil;
 
@@ -54,9 +55,16 @@ public class LoginServlet extends HttpServlet {
 
 			if (passwordString.equals(decryptedPassword)) {
 
+				TokenService tokenService = new TokenService();
 				HttpSession oldSession = req.getSession(false);
-
+// deleting token then session
 				if (oldSession != null) {
+					String oldtoken = (String) oldSession.getAttribute("token");
+					Object userId = oldSession.getAttribute("userId");
+
+					if (oldtoken != null && userId instanceof Integer) {
+						tokenService.revokeToken(oldtoken, (Integer) userId);
+					}
 					oldSession.invalidate();
 				}
 
@@ -64,6 +72,8 @@ public class LoginServlet extends HttpServlet {
 				HttpSession session = req.getSession(true);
 				session.setAttribute("userId", user.getId());
 				session.setAttribute("role", user.getRole());
+				session.setAttribute("token", user.getRole());
+				
 
 				session.setMaxInactiveInterval(30 * 60);
 
