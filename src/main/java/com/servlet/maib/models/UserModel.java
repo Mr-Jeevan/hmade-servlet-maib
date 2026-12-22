@@ -1,5 +1,6 @@
 package com.servlet.maib.models;
 
+import java.math.BigDecimal;
 import java.sql.Timestamp;
 
 public class UserModel {
@@ -11,11 +12,11 @@ public class UserModel {
 	private String email;
 	private String password;
 	private Role role;
-	private Double balance;
+	private BigDecimal balance;
 	private Timestamp createdAt;
 
 	public UserModel() {
-		this.balance = 0.00;
+		this.balance = BigDecimal.ZERO;
 	}
 
 	public UserModel(String fullname, String username, String email, String password, Role role) {
@@ -24,7 +25,7 @@ public class UserModel {
 		this.email = email;
 		this.password = password;
 		this.role = role;
-		this.balance = 0.00;
+		this.balance = BigDecimal.ZERO;
 	}
 
 	public Integer getId() {
@@ -83,11 +84,11 @@ public class UserModel {
 		this.role = role;
 	}
 
-	public Double getBalance() {
+	public BigDecimal getBalance() {
 		return balance;
 	}
 
-	public void setBalance(Double balance) {
+	public void setBalance(BigDecimal balance) {
 		this.balance = balance;
 	}
 
