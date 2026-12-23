@@ -1,4 +1,4 @@
-package com.servlet.maib.models;
+package com.servlet.maib.model;
 
 import java.math.BigDecimal;
 import java.sql.Timestamp;

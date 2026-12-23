@@ -1,12 +1,12 @@
-package com.servlet.maib.servlets;
+package com.servlet.maib.servlet;
 
 
 import java.io.IOException;
 import java.sql.SQLException;
 
 import com.servlet.maib.dao.UserDAO;
-import com.servlet.maib.models.Role;
-import com.servlet.maib.models.UserModel;
+import com.servlet.maib.model.Role;
+import com.servlet.maib.model.UserModel;
 import com.servlet.maib.util.PasswordEncryptionUtil;
 import com.servlet.maib.util.ResponseUtil;
 

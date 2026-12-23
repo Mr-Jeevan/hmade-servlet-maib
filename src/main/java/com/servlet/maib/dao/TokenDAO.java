@@ -9,7 +9,7 @@ import java.sql.Timestamp;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.servlet.maib.models.AuthToken;
+import com.servlet.maib.model.AuthToken;
 import com.servlet.maib.util.DBConnection;
 
 

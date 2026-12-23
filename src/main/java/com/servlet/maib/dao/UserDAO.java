@@ -8,8 +8,8 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.time.Year;
 
-import com.servlet.maib.models.Role;
-import com.servlet.maib.models.UserModel;
+import com.servlet.maib.model.Role;
+import com.servlet.maib.model.UserModel;
 import com.servlet.maib.util.DBConnection;
 
 public class UserDAO {

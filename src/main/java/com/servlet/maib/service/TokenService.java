@@ -9,7 +9,7 @@ import java.time.temporal.ChronoUnit;
 import java.util.List;
 
 import com.servlet.maib.dao.TokenDAO;
-import com.servlet.maib.models.AuthToken;
+import com.servlet.maib.model.AuthToken;
 import com.servlet.maib.util.ConfigLoader;
 import com.servlet.maib.util.TokenEncryptionUtil;
 import com.servlet.maib.util.TokenGeneratorUtil;
